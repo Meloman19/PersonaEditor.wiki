@@ -1,2 +1,3 @@
 Welcome to the PersonaEditor wiki!
-#FNT
+
+[FNT](https://github.com/Meloman19/PersonaEditor/wiki/Font-File-(FNT))
