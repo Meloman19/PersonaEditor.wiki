@@ -35,4 +35,4 @@ Pattern: PersonaEditor.exe FNT "FNTname" [command] [params]
 
 * "newFNT" - File name of new fnt-file (optional). **_Default_**: Font's name with "_NEW.FNT" ending. 
 
-**_Example_**: PersonaEditor.exe FNT "FONT0.FNT" ExportImg "image.bmp"
+**_Example_**: PersonaEditor.exe FNT "FONT0.FNT" ExportImg "Image.bmp" "FontNew.FNT"
