@@ -1,38 +1,28 @@
 Pattern: PersonaEditor.exe FNT "FNTname" [command] [params]
 
 ## **[command]**:
-### 1. **"ExportWT"** - Export width table from FNT to xml-file.
+### 1. **"Export"** - Export width table from FNT to xml-file.
 
-**[params]**: "XML"
+**[params]**: "BMP" "XML"
 
 * "XML" - File name of xml-file (optional). **_Default_**: Font's name with ".xml" extentions. 
 
-**_Example_**: PersonaEditor.exe FNT "FONT0.FNT" ExportWT "Table.xml"
-
-### 2. **"ExportImg"** - Export font image from FNT to bmp-file.
-
-**[params]**: "BMP"
-
 * "BMP" - File name of bmp-file (optional). **_Default_**: Font's name with ".bmp" extentions. 
 
-**_Example_**: PersonaEditor.exe FNT "FONT0.FNT" ExportImg "Image.bmp"
+**_Example 1_**: PersonaEditor.exe FNT "FONT0.FNT" Export "Image.bmp" "Table.xml"
 
-### 3. **"ImportWT"** - Import width table from xml-file to FNT.
+**_Example 2_**: PersonaEditor.exe FNT "FONT0.FNT" Export
 
-**[params]**: "XML" "newFNT"
+### 2. **"Import"** - Import width table from xml-file to FNT.
+
+**[params]**: "BMP" "XML" "newFNT"
+
+* "BMP" - File name of bmp-file (optional). **_Default_**: Font's name with ".bmp" extentions. 
 
 * "XML" - File name of xml-file (optional). **_Default_**: Font's name with ".xml" extentions. 
 
 * "newFNT" - File name of new fnt-file (optional). **_Default_**: Font's name with "_NEW.FNT" ending. 
 
-**_Example_**: PersonaEditor.exe FNT "FONT0.FNT" ImportWT "Table.xml" "FontNew.FNT"
+**_Example 1_**: PersonaEditor.exe FNT "FONT0.FNT" Import "Image.bmp" "Table.xml" "FontNew.FNT"
 
-### 4. **"ImportImg"** - Importfont image from bmp-file to FNT.
-
-**[params]**: "BMP" "newFNT"
-
-* "BMP" - File name of bmp-file (optional). **_Default_**: Font's name with ".bmp" extentions. 
-
-* "newFNT" - File name of new fnt-file (optional). **_Default_**: Font's name with "_NEW.FNT" ending. 
-
-**_Example_**: PersonaEditor.exe FNT "FONT0.FNT" ImportImg "Image.bmp" "FontNew.FNT"
+**_Example 2_**: PersonaEditor.exe FNT "FONT0.FNT" Import
